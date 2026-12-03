@@ -36,7 +36,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
-<img width="1012" height="727" alt="WhatsApp Image 2026-12-03 at 10 13 06 PM nuuuu" src="https://github.com/user-attachments/assets/f1bcaec4-6a40-4ce8-97ce-e74039124ef5" />
+<img width="856" height="637" alt="Screenshot 2026-12-04 000247" src="https://github.com/user-attachments/assets/9bb5bed1-08e3-4a7f-b6e4-233228260f39" />
 
 
 ## RESULT:
